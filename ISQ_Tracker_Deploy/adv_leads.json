@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T00:57:55.429469Z",
+  "generated_at": "2026-12-08T22:46:56.282046Z",
   "total_firms_scanned": 19417,
-  "total_signals_fired": 27226,
+  "total_signals_fired": 27228,
   "kpi": {
     "tier1_count": 101,
-    "tier2_count": 2966,
+    "tier2_count": 2967,
     "tier3_count": 4566,
-    "new_signals_today": 17519
+    "new_signals_today": 17520
   },
   "leads": [
     {
@@ -9694,7 +9694,7 @@
     "NY": 2611,
     "CA": 1837,
     "FL": 1056,
-    "TX": 1047,
+    "TX": 1048,
     "IL": 672,
     "MA": 609,
     "PA": 545,
@@ -9705,7 +9705,7 @@
     "GA": 311,
     "VA": 298,
     "NC": 276,
-    "MI": 269,
+    "MI": 268,
     "MN": 253,
     "WA": 240,
     "MD": 232,
@@ -9716,7 +9716,7 @@
     "UT": 150,
     "OR": 145,
     "IN": 139,
-    "KS": 122,
+    "KS": 123,
     "SC": 109,
     "AL": 95,
     "KY": 78,
@@ -9753,12 +9753,12 @@
     },
     {
       "name": "new_private_funds",
-      "count": 7447,
-      "newCount": 7447
+      "count": 7448,
+      "newCount": 7448
     },
     {
       "name": "existing_private_funds_no_infra",
-      "count": 7306,
+      "count": 7307,
       "newCount": 0
     },
     {
