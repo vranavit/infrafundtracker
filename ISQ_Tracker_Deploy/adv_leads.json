@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T05:25:56.575049Z",
-  "total_firms_scanned": 19443,
-  "total_signals_fired": 27248,
+  "generated_at": "2026-12-16T20:35:55.264005Z",
+  "total_firms_scanned": 19446,
+  "total_signals_fired": 27256,
   "kpi": {
     "tier1_count": 101,
-    "tier2_count": 2967,
+    "tier2_count": 2969,
     "tier3_count": 4568,
-    "new_signals_today": 17532
+    "new_signals_today": 17535
   },
   "leads": [
     {
@@ -9692,17 +9692,17 @@
   ],
   "state_counts": {
     "NY": 2613,
-    "CA": 1838,
+    "CA": 1839,
     "FL": 1059,
     "TX": 1050,
     "IL": 673,
-    "MA": 610,
+    "MA": 611,
     "PA": 546,
     "CT": 521,
     "NJ": 389,
     "OH": 373,
     "CO": 355,
-    "GA": 312,
+    "GA": 313,
     "VA": 299,
     "NC": 276,
     "MI": 271,
@@ -9748,28 +9748,28 @@
   "signal_freq": [
     {
       "name": "institutional_clients_added",
-      "count": 9312,
-      "newCount": 9312
+      "count": 9313,
+      "newCount": 9313
     },
     {
       "name": "new_private_funds",
-      "count": 7453,
-      "newCount": 7453
+      "count": 7454,
+      "newCount": 7454
     },
     {
       "name": "existing_private_funds_no_infra",
-      "count": 7312,
+      "count": 7313,
       "newCount": 0
     },
     {
       "name": "recently_registered",
-      "count": 2404,
+      "count": 2408,
       "newCount": 0
     },
     {
       "name": "fee_based_compensation",
-      "count": 540,
-      "newCount": 540
+      "count": 541,
+      "newCount": 541
     },
     {
       "name": "family_office_detected",
@@ -9830,7 +9830,7 @@
     },
     {
       "name": "No accessible platform",
-      "count": 16488,
+      "count": 16491,
       "tier": 0
     }
   ]
